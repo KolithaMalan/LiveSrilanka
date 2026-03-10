@@ -1,0 +1,47 @@
+{
+    "siteName": "ලයිව් ශ්‍රී ලංකා",
+    "nav": {
+        "home": "මුල් පිටුව",
+        "local": "දේශීය පුවත්",
+        "politics": "දේශපාලන",
+        "business": "ව්‍යාපාර",
+        "world": "ලෝක පුවත්",
+        "sports": "ක්‍රීඩා",
+        "technology": "තාක්ෂණ",
+        "entertainment": "විනෝදාස්වාද",
+        "videos": "වීඩියෝ",
+        "contact": "සම්බන්ධ වන්න"
+    },
+    "categories": {
+        "earliest": "නවතම පුවත්",
+        "sport": "ක්‍රීඩා",
+        "world": "ලෝක පුවත්",
+        "video": "වීඩියෝ පුවත්"
+    },
+    "sections": {
+        "breakingNews": "නවතම පුවත්",
+        "latestNews": "නවතම පුවත්",
+        "videoNews": "වීඩියෝ පුවත්",
+        "trending": "ජනප්‍රිය පුවත්",
+        "mostRead": "වැඩිපුර කියවූ",
+        "advertisement": "දැන්වීම"
+    },
+    "footer": {
+        "about": "අප ගැන",
+        "advertise": "දැන්වීම් පළ කරන්න",
+        "privacy": "පෞද්ගලිකත්ව ප්‍රතිපත්තිය",
+        "contact": "අප අමතන්න",
+        "copyright": "© 2026 ලයිව් ශ්‍රී ලංකා. සියලුම හිමිකම් ඇවිරිණි."
+    },
+    "search": {
+        "placeholder": "පුවත් සොයන්න...",
+        "button": "සොයන්න"
+    },
+    "common": {
+        "readMore": "තවත් කියවන්න",
+        "share": "බෙදාගන්න",
+        "relatedNews": "අදාල පුවත්",
+        "noNews": "පුවත් ලිපි නොමැත.",
+        "loading": "පූරණය වෙමින්..."
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "siteName": "Live Sri Lanka",
+    "nav": {
+        "home": "Home",
+        "local": "Local News",
+        "politics": "Politics",
+        "business": "Business",
+        "world": "World",
+        "sports": "Sports",
+        "technology": "Technology",
+        "entertainment": "Entertainment",
+        "videos": "Videos",
+        "contact": "Contact"
+    },
+    "categories": {
+        "earliest": "Latest News",
+        "sport": "Sports",
+        "world": "World News",
+        "video": "Video News"
+    },
+    "sections": {
+        "breakingNews": "BREAKING NEWS",
+        "latestNews": "Latest News",
+        "videoNews": "Video News",
+        "trending": "Trending News",
+        "mostRead": "Most Read",
+        "advertisement": "Advertisement"
+    },
+    "footer": {
+        "about": "About Us",
+        "advertise": "Advertise",
+        "privacy": "Privacy Policy",
+        "contact": "Contact Us",
+        "copyright": "© 2026 Live Sri Lanka. All rights reserved."
+    },
+    "search": {
+        "placeholder": "Search news...",
+        "button": "Search"
+    },
+    "common": {
+        "readMore": "Read More",
+        "share": "Share",
+        "relatedNews": "Related News",
+        "noNews": "No news articles available.",
+        "loading": "Loading..."
+    }
+}
